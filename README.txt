@@ -30,8 +30,6 @@ after installing and restarting you can open games explorer by either entering t
 manage_games.psm1 is a utility made for working around an issue where modern windows releases appear to have broken the
 shortcut drag and drop functionality to add new games.
 
-optionally you can supply -AllUsers to add or remove a game for all users. This usually has permission issues so it isn't recommended.
-
 to use it, simply write a line within "add_games.ps1" like so:
 
 --< BEGIN CODE BLOCK >----------------
